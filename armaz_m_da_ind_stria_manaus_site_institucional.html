@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Armazém da Indústria Manaus | Material Elétrico, Máquinas &amp; Locação</title>
+  <meta name="description" content="Armazém da Indústria Manaus LTDA (CNPJ 53.382.170/0001-44). Comércio de material elétrico, máquinas industriais, soluções SMD/SMT e PTH, locação e manutenção no Aleixo, Manaus - AM." />
+
+  <!-- Google Fonts: Space Grotesk & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            steelbg: '#0B0F14',
+            slatecard: '#131A22',
+            slateborder: '#222E3C',
+            lighttext: '#F1F5F9',
+            mutedtext: '#94A3B8',
+            ambertech: {
+              DEFAULT: '#F59E0B',
+              dark: '#D97706',
+              pale: 'rgba(245, 158, 11, 0.12)',
+            },
+            steelblue: {
+              DEFAULT: '#38BDF8',
+              pale: 'rgba(56, 189, 248, 0.12)',
+            }
+          },
+          fontFamily: {
+            display: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            amber: '0 12px 30px -10px rgba(245, 158, 11, 0.28)',
+            industrial: '0 20px 45px -20px rgba(0, 0, 0, 0.75)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #0B0F14;
+      color: #F1F5F9;
+      font-family: 'Inter', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Space Grotesk', system-ui, sans-serif;
+    }
+
+    .tech-gradient-text {
+      background: linear-gradient(135deg, #FBBF24 0%, #F59E0B 50%, #38BDF8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-grid-bg {
+      background-color: #0B0F14;
+      background-image:
+        radial-gradient(circle at 82% 18%, rgba(245, 158, 11, 0.12) 0%, transparent 45%),
+        radial-gradient(circle at 14% 82%, rgba(56, 189, 248, 0.08) 0%, transparent 45%),
+        linear-gradient(to right, rgba(34, 46, 60, 0.35) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(34, 46, 60, 0.35) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+    }
+
+    .card-industrial-hover {
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card-industrial-hover:hover {
+      transform: translateY(-4px);
+      border-color: rgba(245, 158, 11, 0.45);
+      box-shadow: 0 18px 36px -16px rgba(245, 158, 11, 0.16);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-ambertech selection:text-steelbg">
+
+  <!-- ==================== CABEÇALHO FIXO ==================== -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-steelbg/85 backdrop-blur-md border-b border-slateborder">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logotipo Vetorial Exclusivo SVG (Engrenagem / Circuito Industrial) -->
+      <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+        <div class="w-11 h-11 rounded-xl bg-slatecard border border-ambertech/40 flex items-center justify-center group-hover:border-ambertech transition shadow-sm">
+          <svg class="w-6 h-6 text-ambertech" viewBox="0 0 32 32" fill="none">
+            <path d="M16 4L18.2 7.2L22.1 6.5L22.9 10.3L26.5 11.7L25.4 15.5L28 18.5L25.4 21.5L26.5 25.3L22.9 26.7L22.1 30.5L18.2 29.8L16 33" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0" />
+            <circle cx="16" cy="16" r="10" stroke="currentColor" stroke-width="2" stroke-dasharray="4 3" />
+            <rect x="11.5" y="11.5" width="9" height="9" rx="2" stroke="#38BDF8" stroke-width="1.8" />
+            <circle cx="16" cy="16" r="2.2" fill="currentColor" />
+            <path d="M16 4V8M16 24V28M4 16H8M24 16H28" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div>
+          <span class="block font-display text-base sm:text-lg font-bold tracking-wide text-lighttext leading-none">
+            ARMAZÉM DA INDÚSTRIA
+          </span>
+          <span class="block text-[10px] tracking-[0.26em] text-ambertech uppercase mt-1 font-semibold">
+            Manaus • AM
+          </span>
+        </div>
+      </a>
+
+      <!-- Navegação Desktop -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-mutedtext">
+        <a href="#inicio" class="hover:text-ambertech transition-colors">Início</a>
+        <a href="#sobre" class="hover:text-ambertech transition-colors">Sobre</a>
+        <a href="#solucoes" class="hover:text-ambertech transition-colors">Soluções</a>
+        <a href="#diferenciais" class="hover:text-ambertech transition-colors">Diferenciais</a>
+        <a href="#contato" class="hover:text-ambertech transition-colors">Contato</a>
+      </nav>
+
+      <!-- Botão CTA + Menu Mobile -->
+      <div class="flex items-center gap-3">
+        <button onclick="openQuoteModal('Material Elétrico Industrial')" class="bg-ambertech hover:bg-ambertech-dark text-steelbg font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl transition shadow-amber cursor-pointer">
+          Solicitar Cotação
+        </button>
+        <button id="mobileMenuBtn" aria-label="Abrir Menu" class="lg:hidden p-2.5 rounded-xl border border-slateborder bg-slatecard text-lighttext hover:border-ambertech transition">
+          <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-slatecard border-b border-slateborder px-6 py-5 space-y-2 text-sm shadow-2xl">
+      <a href="#inicio" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-lighttext hover:bg-steelbg hover:text-ambertech transition">Início</a>
+      <a href="#sobre" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-lighttext hover:bg-steelbg hover:text-ambertech transition">Sobre</a>
+      <a href="#solucoes" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-lighttext hover:bg-steelbg hover:text-ambertech transition">Soluções</a>
+      <a href="#diferenciais" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-lighttext hover:bg-steelbg hover:text-ambertech transition">Diferenciais</a>
+      <a href="#contato" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-lighttext hover:bg-steelbg hover:text-ambertech transition">Contato</a>
+    </div>
+  </header>
+
+  <!-- ==================== 1. HERO SECTION ==================== -->
+  <section id="inicio" class="hero-grid-bg pt-32 pb-20 lg:pt-40 lg:pb-28 border-b border-slateborder relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Conteúdo Principal -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-slatecard border border-ambertech/35 text-ambertech text-xs font-semibold tracking-wider uppercase">
+            <span class="w-2 h-2 rounded-full bg-ambertech animate-pulse"></span>
+            Aleixo • Manaus - AM
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.4rem] font-bold leading-[1.1] text-lighttext">
+            Soluções em <span class="tech-gradient-text">material elétrico</span>, máquinas industriais e locação.
+          </h1>
+
+          <p class="text-mutedtext text-base sm:text-lg max-w-2xl leading-relaxed">
+            O <strong class="text-lighttext font-semibold">Armazém da Indústria Manaus</strong> fornece equipamentos, insumos elétricos, locação de máquinas, manutenção técnica e soluções para linhas eletrônicas <strong class="text-lighttext font-semibold">SMD/SMT e PTH</strong> com agilidade para o Polo Industrial de Manaus e clientes em geral.
+          </p>
+
+          <div class="pt-2 flex flex-wrap items-center gap-4">
+            <button onclick="openQuoteModal('Máquinas & Equipamentos Industriais')" class="bg-ambertech hover:bg-ambertech-dark text-steelbg font-bold px-7 py-4 rounded-xl transition shadow-amber flex items-center gap-2.5 cursor-pointer">
+              <span>Solicitar Cotação</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </button>
+            <a href="#solucoes" class="px-7 py-4 rounded-xl border border-slateborder bg-slatecard/80 hover:border-steelblue text-lighttext font-semibold transition">
+              Ver Catálogo
+            </a>
+          </div>
+
+          <!-- Indicadores Rápidos -->
+          <div class="pt-6 grid grid-cols-3 gap-4 border-t border-slateborder max-w-xl">
+            <div>
+              <p class="font-display text-lg sm:text-2xl font-bold text-ambertech">B2B &amp; Varejo</p>
+              <p class="text-xs text-mutedtext mt-0.5">Atendimento técnico</p>
+            </div>
+            <div>
+              <p class="font-display text-lg sm:text-2xl font-bold text-steelblue">Manaus - AM</p>
+              <p class="text-xs text-mutedtext mt-0.5">Bairro Aleixo</p>
+            </div>
+            <div>
+              <p class="font-display text-lg sm:text-2xl font-bold text-lighttext">Venda &amp; Locação</p>
+              <p class="text-xs text-mutedtext mt-0.5">Máquinas e suporte</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cartão Institucional Lateral -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-2xl bg-slatecard border border-slateborder p-7 sm:p-9 shadow-industrial">
+            <div class="absolute -top-4 -right-4 w-28 h-28 bg-ambertech/10 rounded-full blur-2xl pointer-events-none"></div>
+
+            <div class="flex flex-col items-center text-center border border-slateborder rounded-xl p-6 sm:p-7 bg-steelbg/80">
+              <!-- Brasão SVG Industrial -->
+              <div class="w-20 h-20 rounded-2xl bg-slatecard border border-ambertech/40 flex items-center justify-center mb-4">
+                <svg class="w-12 h-12 text-ambertech" viewBox="0 0 48 48" fill="none">
+                  <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2" stroke-dasharray="5 4" />
+                  <circle cx="24" cy="24" r="12" stroke="#38BDF8" stroke-width="1.5" opacity="0.85" />
+                  <rect x="18" y="18" width="12" height="12" rx="2" stroke="currentColor" stroke-width="2" />
+                  <circle cx="24" cy="24" r="2.8" fill="#38BDF8" />
+                  <path d="M24 3V8M24 40V45M3 24H8M40 24H45" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+                </svg>
+              </div>
+
+              <span class="text-[11px] uppercase tracking-[0.26em] text-steelblue font-semibold">Polo Industrial &amp; Comércio</span>
+              <h2 class="font-display text-xl sm:text-2xl font-bold text-lighttext mt-1.5">
+                Armazém da Indústria
+              </h2>
+              <p class="text-xs text-mutedtext mt-1.5">
+                Rua Cumucim, 22 • Bairro Aleixo • Manaus - AM
+              </p>
+
+              <div class="w-full h-px bg-slateborder my-5"></div>
+
+              <div class="w-full space-y-2.5 text-left text-xs sm:text-sm">
+                <div class="flex justify-between gap-2">
+                  <span class="text-mutedtext">Segunda a Sexta</span>
+                  <span class="text-lighttext font-semibold">08:00 às 18:00</span>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <span class="text-mutedtext">WhatsApp Oficial</span>
+                  <a href="https://wa.me/5592991583803" target="_blank" rel="noopener noreferrer" class="text-ambertech hover:underline font-bold">(92) 99158-3803</a>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <span class="text-mutedtext">CNPJ</span>
+                  <span class="font-mono text-xs text-lighttext">53.382.170/0001-44</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-4 flex items-center justify-between text-xs text-mutedtext px-1">
+              <span>Fundada em 05/01/2024</span>
+              <button onclick="openQuoteModal('Material Elétrico Industrial')" class="text-ambertech hover:text-lighttext font-semibold transition cursor-pointer">
+                Cotar agora &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 2. SOBRE / HISTÓRIA ==================== -->
+  <section id="sobre" class="py-20 lg:py-24 border-b border-slateborder bg-slatecard/35">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+
+        <div class="lg:col-span-5 space-y-5 reveal">
+          <span class="text-xs font-bold uppercase tracking-[0.24em] text-ambertech">Sobre a Empresa</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-lighttext leading-tight">
+            Suporte técnico e fornecimento confiável para a indústria em Manaus.
+          </h2>
+          <p class="text-mutedtext leading-relaxed">
+            Fundado em <strong class="text-lighttext font-semibold">05 de janeiro de 2024</strong> no bairro <strong class="text-lighttext font-semibold">Aleixo, Manaus - AM</strong>, o <strong class="text-lighttext font-semibold">Armazém da Indústria Manaus LTDA</strong> atua com foco em produtividade industrial, atendimento ágil e soluções sob medida para empresas, integradores e técnicos.
+          </p>
+          <p class="text-mutedtext leading-relaxed">
+            Unimos comércio varejista de material elétrico, atacado de máquinas industriais, locação de equipamentos e manutenção especializada — incluindo suporte para processos de produção eletrônica <strong class="text-lighttext font-semibold">SMD/SMT e PTH</strong>.
+          </p>
+        </div>
+
+        <!-- 4 Pilares -->
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5 reveal">
+          <!-- Pilar 1 -->
+          <div class="bg-slatecard border border-slateborder rounded-2xl p-6 card-industrial-hover">
+            <div class="w-11 h-11 rounded-xl bg-ambertech-pale text-ambertech flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-lighttext mb-2">Material Elétrico Industrial</h3>
+            <p class="text-sm text-mutedtext leading-relaxed">
+              Componentes de proteção, comando, fiação, conectores, disjuntores e acessórios para instalações industriais e comerciais.
+            </p>
+          </div>
+
+          <!-- Pilar 2 -->
+          <div class="bg-slatecard border border-slateborder rounded-2xl p-6 card-industrial-hover">
+            <div class="w-11 h-11 rounded-xl bg-steelblue-pale text-steelblue flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <rect x="3" y="4" width="18" height="14" rx="2" />
+                <path stroke-linecap="round" d="M8 20h8M12 18v2" />
+              </svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-lighttext mb-2">Máquinas &amp; Equipamentos (Atacado)</h3>
+            <p class="text-sm text-mutedtext leading-relaxed">
+              Fornecimento atacadista de maquinário e periféricos industriais para ampliar capacidade produtiva com confiabilidade.
+            </p>
+          </div>
+
+          <!-- Pilar 3 -->
+          <div class="bg-slatecard border border-slateborder rounded-2xl p-6 card-industrial-hover">
+            <div class="w-11 h-11 rounded-xl bg-ambertech-pale text-ambertech flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+              </svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-lighttext mb-2">Locação de Equipamentos</h3>
+            <p class="text-sm text-mutedtext leading-relaxed">
+              Contratos flexíveis de aluguel de máquinas e equipamentos para projetos sazonais, paradas programadas e obras técnicas.
+            </p>
+          </div>
+
+          <!-- Pilar 4 -->
+          <div class="bg-slatecard border border-slateborder rounded-2xl p-6 card-industrial-hover">
+            <div class="w-11 h-11 rounded-xl bg-steelblue-pale text-steelblue flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-lighttext mb-2">Manutenção &amp; Linhas SMD/PTH</h3>
+            <p class="text-sm text-mutedtext leading-relaxed">
+              Manutenção preventiva e corretiva em geral, além de equipamentos e suporte técnico voltados à produção eletrônica SMD/SMT e PTH.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. CATÁLOGO FILTRÁVEL ==================== -->
+  <section id="solucoes" class="py-20 lg:py-24 border-b border-slateborder">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.24em] text-ambertech">Catálogo de Soluções</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-lighttext mt-2">
+          Produtos, máquinas e serviços técnicos
+        </h2>
+        <p class="text-mutedtext text-sm sm:text-base mt-3">
+          Filtre por linha de atuação abaixo e clique em <strong class="text-lighttext">Cotar</strong> para gerar seu protocolo exclusivo.
+        </p>
+
+        <!-- Abas de Filtro -->
+        <div class="mt-7 inline-flex flex-wrap justify-center gap-2 p-1.5 rounded-2xl bg-slatecard border border-slateborder">
+          <button data-filter="all" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-ambertech text-steelbg transition cursor-pointer">
+            Todos
+          </button>
+          <button data-filter="eletrico" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-mutedtext hover:text-lighttext transition cursor-pointer">
+            Material Elétrico
+          </button>
+          <button data-filter="maquinas" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-mutedtext hover:text-lighttext transition cursor-pointer">
+            Máquinas &amp; SMD/PTH
+          </button>
+          <button data-filter="locacao" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-mutedtext hover:text-lighttext transition cursor-pointer">
+            Locação &amp; Manutenção
+          </button>
+        </div>
+      </div>
+
+      <!-- Grid de 6 Cards -->
+      <div id="catalogGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Card 1 -->
+        <article data-category="eletrico" class="catalog-card reveal bg-slatecard border border-slateborder rounded-2xl p-6 flex flex-col justify-between card-industrial-hover">
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <span class="text-[11px] uppercase tracking-wider text-ambertech font-bold">Material Elétrico</span>
+              <span class="text-[11px] font-semibold text-steelblue bg-steelblue-pale px-2.5 py-1 rounded-full">Varejo &amp; B2B</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-lighttext mt-3">Automação, Comando &amp; Proteção</h3>
+            <p class="text-sm text-mutedtext mt-2 leading-relaxed">
+              Disjuntores, contatores, relés térmicos, fontes chaveadas, botoeiras e componentes para montagem de painéis elétricos industriais.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-slateborder flex items-center justify-between">
+            <span class="text-xs text-mutedtext">Pronta consulta</span>
+            <button onclick="openQuoteModal('Automação, Comando & Proteção')" class="text-xs font-bold text-ambertech hover:text-lighttext flex items-center gap-1 cursor-pointer">
+              Cotar <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article data-category="eletrico" class="catalog-card reveal bg-slatecard border border-slateborder rounded-2xl p-6 flex flex-col justify-between card-industrial-hover">
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <span class="text-[11px] uppercase tracking-wider text-ambertech font-bold">Material Elétrico</span>
+              <span class="text-[11px] font-semibold text-ambertech bg-ambertech-pale px-2.5 py-1 rounded-full">Infraestrutura</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-lighttext mt-3">Cabos, Conectores &amp; Iluminação</h3>
+            <p class="text-sm text-mutedtext mt-2 leading-relaxed">
+              Cabos elétricos, terminais, eletrodutos, canaletas, tomadas industriais e luminárias LED de alto rendimento para galpões e fábricas.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-slateborder flex items-center justify-between">
+            <span class="text-xs text-mutedtext">Linha completa</span>
+            <button onclick="openQuoteModal('Cabos, Conectores & Iluminação')" class="text-xs font-bold text-ambertech hover:text-lighttext flex items-center gap-1 cursor-pointer">
+              Cotar <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article data-category="maquinas" class="catalog-card reveal bg-slatecard border border-ambertech/40 rounded-2xl p-6 flex flex-col justify-between card-industrial-hover relative">
+          <span class="absolute -top-3 right-5 bg-ambertech text-steelbg text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+            Destaque PIM
+          </span>
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <span class="text-[11px] uppercase tracking-wider text-steelblue font-bold">Máquinas &amp; SMD/PTH</span>
+              <span class="text-[11px] font-semibold text-steelblue bg-steelblue-pale px-2.5 py-1 rounded-full">Eletrônica</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-lighttext mt-3">Equipamentos SMD/SMT &amp; PTH</h3>
+            <p class="text-sm text-mutedtext mt-2 leading-relaxed">
+              Soluções, acessórios e equipamentos voltados para linhas de montagem de placas eletrônicas, soldagem, inspeção e controle ESD.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-slateborder flex items-center justify-between">
+            <span class="text-xs text-mutedtext">Atendimento técnico</span>
+            <button onclick="openQuoteModal('Equipamentos SMD/SMT & PTH')" class="text-xs font-bold text-ambertech hover:text-lighttext flex items-center gap-1 cursor-pointer">
+              Cotar <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article data-category="maquinas" class="catalog-card reveal bg-slatecard border border-slateborder rounded-2xl p-6 flex flex-col justify-between card-industrial-hover">
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <span class="text-[11px] uppercase tracking-wider text-steelblue font-bold">Máquinas &amp; SMD/PTH</span>
+              <span class="text-[11px] font-semibold text-ambertech bg-ambertech-pale px-2.5 py-1 rounded-full">Atacado</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-lighttext mt-3">Máquinas &amp; Equipamentos Industriais</h3>
+            <p class="text-sm text-mutedtext mt-2 leading-relaxed">
+              Comercialização no atacado de maquinário, ferramentas elétricas profissionais e equipamentos auxiliares para linhas de produção e oficinas.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-slateborder flex items-center justify-between">
+            <span class="text-xs text-mutedtext">Condições B2B</span>
+            <button onclick="openQuoteModal('Máquinas & Equipamentos Industriais')" class="text-xs font-bold text-ambertech hover:text-lighttext flex items-center gap-1 cursor-pointer">
+              Cotar <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article data-category="locacao" class="catalog-card reveal bg-slatecard border border-slateborder rounded-2xl p-6 flex flex-col justify-between card-industrial-hover">
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <span class="text-[11px] uppercase tracking-wider text-ambertech font-bold">Locação &amp; Manutenção</span>
+              <span class="text-[11px] font-semibold text-steelblue bg-steelblue-pale px-2.5 py-1 rounded-full">Contratos</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-lighttext mt-3">Locação de Máquinas &amp; Equipamentos</h3>
+            <p class="text-sm text-mutedtext mt-2 leading-relaxed">
+              Aluguel ágil de equipamentos industriais por diária, semana ou contrato mensal para manter sua operação ativa sem alto investimento inicial.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-slateborder flex items-center justify-between">
+            <span class="text-xs text-mutedtext">Flexibilidade</span>
+            <button onclick="openQuoteModal('Locação de Máquinas & Equipamentos')" class="text-xs font-bold text-ambertech hover:text-lighttext flex items-center gap-1 cursor-pointer">
+              Cotar <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article data-category="locacao" class="catalog-card reveal bg-slatecard border border-slateborder rounded-2xl p-6 flex flex-col justify-between card-industrial-hover">
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <span class="text-[11px] uppercase tracking-wider text-ambertech font-bold">Locação &amp; Manutenção</span>
+              <span class="text-[11px] font-semibold text-ambertech bg-ambertech-pale px-2.5 py-1 rounded-full">Suporte</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-lighttext mt-3">Manutenção &amp; Consertos em Geral</h3>
+            <p class="text-sm text-mutedtext mt-2 leading-relaxed">
+              Diagnóstico técnico, reparos elétricos e manutenção preventiva ou corretiva para reduzir tempo de máquina parada na sua empresa.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-slateborder flex items-center justify-between">
+            <span class="text-xs text-mutedtext">Atendimento ágil</span>
+            <button onclick="openQuoteModal('Manutenção & Consertos em Geral')" class="text-xs font-bold text-ambertech hover:text-lighttext flex items-center gap-1 cursor-pointer">
+              Cotar <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. DIFERENCIAIS / CTA PIM ==================== -->
+  <section id="diferenciais" class="py-20 border-b border-slateborder bg-slatecard/35">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+      <div class="rounded-2xl bg-gradient-to-br from-slatecard via-steelbg to-slatecard border border-ambertech/30 p-8 sm:p-12 shadow-industrial">
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <span class="text-xs font-bold uppercase tracking-[0.24em] text-steelblue">Polo Industrial de Manaus &amp; Região</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-lighttext leading-tight">
+              Precisa de cotação rápida para sua fábrica, obra ou manutenção?
+            </h2>
+            <p class="text-mutedtext leading-relaxed text-sm sm:text-base">
+              Atendemos empresas do Polo Industrial de Manaus, instaladores, engenheiros e clientes finais com agilidade no orçamento, orientação técnica e emissão de nota fiscal.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col gap-3 lg:items-end">
+            <button onclick="openQuoteModal('Cotação Geral / B2B')" class="w-full sm:w-auto bg-ambertech hover:bg-ambertech-dark text-steelbg font-bold px-8 py-4 rounded-xl transition shadow-amber text-center cursor-pointer">
+              Solicitar Cotação Agora
+            </button>
+            <a href="https://wa.me/5592991583803?text=Ol%C3%A1%2C%20Armaz%C3%A9m%20da%20Ind%C3%BAstria%20Manaus!%20Gostaria%20de%20solicitar%20uma%20cota%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 py-4 rounded-xl border border-slateborder hover:border-steelblue text-lighttext font-semibold text-center transition">
+              WhatsApp: (92) 99158-3803
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. LOCALIZAÇÃO & CONTATO ==================== -->
+  <section id="contato" class="py-20 lg:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+
+        <!-- Cartões de Contato -->
+        <div class="lg:col-span-5 space-y-6 reveal">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.24em] text-ambertech">Localização &amp; Contato</span>
+            <h2 class="font-display text-3xl font-bold text-lighttext mt-2">Fale com nossa equipe em Manaus</h2>
+            <p class="text-mutedtext text-sm mt-2 leading-relaxed">
+              Visite nosso endereço no bairro Aleixo ou envie sua lista de itens pelo formulário ao lado para resposta rápida.
+            </p>
+          </div>
+
+          <div class="space-y-4 text-sm">
+            <!-- Endereço -->
+            <div class="p-5 rounded-2xl bg-slatecard border border-slateborder">
+              <p class="text-xs uppercase tracking-wider text-ambertech font-bold">Endereço Oficial</p>
+              <p class="text-lighttext font-semibold text-base mt-1">Rua Cumucim, 22</p>
+              <p class="text-mutedtext mt-0.5">Bairro Aleixo • Manaus - AM • CEP 69060-105</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Rua+Cumucim+22+Aleixo+Manaus+AM+69060105" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center gap-2 text-xs font-bold text-steelblue hover:underline">
+                <span>Abrir rota no Google Maps</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 3h7v7m0-7L10 14M5 5v14h14v-7" />
+                </svg>
+              </a>
+            </div>
+
+            <!-- Telefone / WhatsApp único -->
+            <div class="p-5 rounded-2xl bg-slatecard border border-slateborder">
+              <p class="text-xs uppercase tracking-wider text-steelblue font-bold">Telefone / WhatsApp Oficial</p>
+              <p class="text-lighttext font-bold text-base mt-1">(92) 99158-3803</p>
+              <a href="https://wa.me/5592991583803" target="_blank" rel="noopener noreferrer" class="inline-block text-xs font-bold text-ambertech hover:underline mt-1.5">
+                Iniciar conversa no WhatsApp &rarr;
+              </a>
+            </div>
+
+            <!-- E-mail Oficial -->
+            <div class="p-5 rounded-2xl bg-slatecard border border-slateborder">
+              <p class="text-xs uppercase tracking-wider text-ambertech font-bold">E-mail Comercial</p>
+              <a href="mailto:luiz@armazemdaindustria.com.br" class="text-lighttext font-semibold mt-1 block hover:text-steelblue transition break-all">
+                luiz@armazemdaindustria.com.br
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulário Rápido de Cotação -->
+        <div class="lg:col-span-7 reveal">
+          <div class="bg-slatecard border border-slateborder rounded-2xl p-6 sm:p-8 shadow-industrial">
+            <h3 class="font-display text-2xl font-bold text-lighttext">Solicitar Cotação Rápida</h3>
+            <p class="text-sm text-mutedtext mt-1 mb-6">
+              Preencha os dados abaixo para gerar seu protocolo (<span class="font-mono font-bold text-ambertech">AI-XXXX</span>), copiar o resumo ou enviar direto para nosso WhatsApp.
+            </p>
+
+            <form id="quickQuoteForm" class="space-y-4" novalidate>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="quickName" class="block text-xs uppercase tracking-wider text-mutedtext font-semibold mb-1.5">Nome / Empresa *</label>
+                  <input type="text" id="quickName" required placeholder="Ex: João Silva / Indústria XYZ" class="w-full px-4 py-3 rounded-xl bg-steelbg border border-slateborder text-lighttext text-sm focus:outline-none focus:border-ambertech" />
+                </div>
+                <div>
+                  <label for="quickPhone" class="block text-xs uppercase tracking-wider text-mutedtext font-semibold mb-1.5">Telefone / WhatsApp *</label>
+                  <input type="tel" id="quickPhone" required placeholder="(92) 99999-9999" class="w-full px-4 py-3 rounded-xl bg-steelbg border border-slateborder text-lighttext text-sm focus:outline-none focus:border-ambertech" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="quickItem" class="block text-xs uppercase tracking-wider text-mutedtext font-semibold mb-1.5">Categoria / Solução *</label>
+                  <select id="quickItem" class="w-full px-4 py-3 rounded-xl bg-steelbg border border-slateborder text-lighttext text-sm focus:outline-none focus:border-ambertech">
+                    <option value="Material Elétrico Industrial">Material Elétrico Industrial</option>
+                    <option value="Automação, Comando & Proteção">Automação, Comando &amp; Proteção</option>
+                    <option value="Cabos, Conectores & Iluminação">Cabos, Conectores &amp; Iluminação</option>
+                    <option value="Equipamentos SMD/SMT & PTH">Equipamentos SMD/SMT &amp; PTH</option>
+                    <option value="Máquinas & Equipamentos Industriais">Máquinas &amp; Equipamentos Industriais</option>
+                    <option value="Locação de Máquinas & Equipamentos">Locação de Máquinas &amp; Equipamentos</option>
+                    <option value="Manutenção & Consertos em Geral">Manutenção &amp; Consertos em Geral</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="quickDetails" class="block text-xs uppercase tracking-wider text-mutedtext font-semibold mb-1.5">Itens / Quantidade / Urgência *</label>
+                  <input type="text" id="quickDetails" required placeholder="Ex: 5 disjuntores, prazo urgente" class="w-full px-4 py-3 rounded-xl bg-steelbg border border-slateborder text-lighttext text-sm focus:outline-none focus:border-ambertech" />
+                </div>
+              </div>
+
+              <div id="quickError" class="hidden p-3.5 rounded-xl bg-red-500/10 border border-red-500/30 text-red-400 text-xs font-semibold"></div>
+
+              <button type="submit" class="w-full bg-ambertech hover:bg-ambertech-dark text-steelbg font-bold py-3.5 rounded-xl transition shadow-amber cursor-pointer">
+                Gerar Protocolo de Cotação
+              </button>
+            </form>
+
+            <!-- Resultado do Protocolo -->
+            <div id="quickResultBox" class="hidden mt-6 p-5 rounded-xl bg-steelbg border border-ambertech/40 space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="font-display text-base font-bold text-lighttext">Protocolo Gerado com Sucesso</span>
+                <span id="quickProtocolBadge" class="px-3 py-1 rounded-full bg-ambertech text-steelbg font-mono text-xs font-bold"></span>
+              </div>
+
+              <pre id="quickFormattedSummary" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-lighttext bg-slatecard p-3.5 rounded-xl border border-slateborder leading-relaxed"></pre>
+
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <button type="button" onclick="copySummary('quickFormattedSummary', 'quickCopyFeedback')" class="px-4 py-2.5 rounded-xl border border-slateborder bg-slatecard hover:border-steelblue text-lighttext text-xs font-bold transition cursor-pointer">
+                    Copiar Resumo
+                  </button>
+                  <button type="button" onclick="sendSummaryToWhatsApp('quickFormattedSummary')" class="px-4 py-2.5 rounded-xl bg-ambertech hover:bg-ambertech-dark text-steelbg text-xs font-bold transition cursor-pointer">
+                    Enviar no WhatsApp
+                  </button>
+                </div>
+                <span id="quickCopyFeedback" class="text-xs text-steelblue font-bold hidden">Resumo copiado!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. RODAPÉ CORPORATIVO ==================== -->
+  <footer class="bg-slatecard border-t border-slateborder py-12 text-xs text-mutedtext">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pb-8 border-b border-slateborder">
+        <div>
+          <span class="font-display text-lg font-bold text-lighttext tracking-wide">ARMAZÉM DA INDÚSTRIA MANAUS</span>
+          <p class="mt-1">Material elétrico, máquinas industriais, locação, manutenção e soluções SMD/SMT &amp; PTH.</p>
+        </div>
+        <div class="flex flex-wrap gap-6 font-medium">
+          <a href="#inicio" class="hover:text-ambertech transition">Início</a>
+          <a href="#sobre" class="hover:text-ambertech transition">Sobre</a>
+          <a href="#solucoes" class="hover:text-ambertech transition">Soluções</a>
+          <a href="#diferenciais" class="hover:text-ambertech transition">Diferenciais</a>
+          <a href="#contato" class="hover:text-ambertech transition">Contato</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row justify-between gap-4 leading-relaxed">
+        <div>
+          <p class="text-lighttext font-semibold">
+            ARMAZEM DA INDUSTRIA MANAUS LTDA — CNPJ: 53.382.170/0001-44
+          </p>
+          <p>
+            Rua Cumucim, 22 — Bairro Aleixo, Manaus - AM, CEP 69060-105 • WhatsApp: (92) 99158-3803 • E-mail: luiz@armazemdaindustria.com.br
+          </p>
+        </div>
+        <p class="sm:text-right">
+          &copy; <span id="currentYear"></span> Armazém da Indústria Manaus LTDA. Todos os direitos reservados.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== 7. MODAL DE COTAÇÃO ==================== -->
+  <div id="quoteModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+    <div class="bg-slatecard border border-ambertech/40 rounded-2xl max-w-md w-full p-6 sm:p-7 relative shadow-2xl">
+      <button onclick="closeQuoteModal()" aria-label="Fechar modal" class="absolute top-4 right-4 text-mutedtext hover:text-lighttext p-1.5 rounded-xl hover:bg-steelbg transition cursor-pointer">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <span class="text-[11px] uppercase tracking-[0.24em] text-ambertech font-bold">Cotação Técnica</span>
+      <h3 class="font-display text-2xl font-bold text-lighttext mt-1">Armazém da Indústria</h3>
+      <p class="text-xs text-mutedtext mt-1 mb-5">Gere seu protocolo exclusivo e envie para nosso WhatsApp oficial.</p>
+
+      <form id="modalQuoteForm" class="space-y-4" novalidate>
+        <div>
+          <label for="modalName" class="block text-xs uppercase tracking-wider text-mutedtext font-semibold mb-1">Nome / Empresa *</label>
+          <input type="text" id="modalName" required placeholder="Digite seu nome ou empresa" class="w-full px-3.5 py-2.5 rounded-xl bg-steelbg border border-slateborder text-lighttext text-sm focus:outline-none focus:border-ambertech" />
+        </div>
+
+        <div>
+          <label for="modalPhone" class="block text-xs uppercase tracking-wider text-mutedtext font-semibold mb-1">Telefone / WhatsApp *</label>
+          <input type="tel" id="modalPhone" required placeholder="(92) 99999-9999" class="w-full px-3.5 py-2.5 rounded-xl bg-steelbg border border-slateborder text-lighttext text-sm focus:outline-none focus:border-ambertech" />
+        </div>
+
+        <div>
+          <label for="modalItem" class="block text-xs uppercase tracking-wider text-mutedtext font-semibold mb-1">Item / Solução *</label>
+          <select id="modalItem" class="w-full px-3.5 py-2.5 rounded-xl bg-steelbg border border-slateborder text-lighttext text-sm focus:outline-none focus:border-ambertech">
+            <option value="Material Elétrico Industrial">Material Elétrico Industrial</option>
+            <option value="Automação, Comando & Proteção">Automação, Comando &amp; Proteção</option>
+            <option value="Cabos, Conectores & Iluminação">Cabos, Conectores &amp; Iluminação</option>
+            <option value="Equipamentos SMD/SMT & PTH">Equipamentos SMD/SMT &amp; PTH</option>
+            <option value="Máquinas & Equipamentos Industriais">Máquinas &amp; Equipamentos Industriais</option>
+            <option value="Locação de Máquinas & Equipamentos">Locação de Máquinas &amp; Equipamentos</option>
+            <option value="Manutenção & Consertos em Geral">Manutenção &amp; Consertos em Geral</option>
+            <option value="Cotação Geral / B2B">Cotação Geral / B2B</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="modalDetails" class="block text-xs uppercase tracking-wider text-mutedtext font-semibold mb-1">Detalhes / Especificações *</label>
+          <input type="text" id="modalDetails" required placeholder="Ex: Quantidade, voltagem ou modelo" class="w-full px-3.5 py-2.5 rounded-xl bg-steelbg border border-slateborder text-lighttext text-sm focus:outline-none focus:border-ambertech" />
+        </div>
+
+        <div id="modalError" class="hidden p-3 rounded-xl bg-red-500/10 border border-red-500/30 text-red-400 text-xs font-semibold"></div>
+
+        <button type="submit" class="w-full bg-ambertech hover:bg-ambertech-dark text-steelbg font-bold py-3 rounded-xl transition shadow-amber cursor-pointer">
+          Gerar Protocolo
+        </button>
+      </form>
+
+      <!-- Resultado no Modal -->
+      <div id="modalResultBox" class="hidden mt-5 p-4 rounded-xl bg-steelbg border border-ambertech/40 space-y-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-display text-sm font-bold text-lighttext">Protocolo Confirmado</span>
+          <span id="modalProtocolBadge" class="px-2.5 py-0.5 rounded-full bg-ambertech text-steelbg font-mono text-xs font-bold"></span>
+        </div>
+        <pre id="modalFormattedSummary" class="whitespace-pre-wrap font-sans text-xs text-lighttext bg-slatecard p-3 rounded-xl border border-slateborder leading-relaxed"></pre>
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" onclick="copySummary('modalFormattedSummary', 'modalCopyFeedback')" class="px-3.5 py-2 rounded-xl border border-slateborder bg-slatecard hover:border-steelblue text-lighttext text-xs font-bold transition cursor-pointer">
+              Copiar Resumo
+            </button>
+            <button type="button" onclick="sendSummaryToWhatsApp('modalFormattedSummary')" class="px-3.5 py-2 rounded-xl bg-ambertech hover:bg-ambertech-dark text-steelbg text-xs font-bold transition cursor-pointer">
+              Enviar no WhatsApp
+            </button>
+          </div>
+          <span id="modalCopyFeedback" class="text-[11px] text-steelblue font-bold hidden">Copiado!</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SCRIPTS INTERATIVOS ==================== -->
+  <script>
+    // Número único oficial de WhatsApp
+    const WHATSAPP_NUMBER = '5592991583803';
+
+    // Ano dinâmico no rodapé
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Menu mobile
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+      menuIconOpen.classList.remove('hidden');
+      menuIconClose.classList.add('hidden');
+    }
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (isHidden) {
+        mobileMenu.classList.remove('hidden');
+        menuIconOpen.classList.add('hidden');
+        menuIconClose.classList.remove('hidden');
+      } else {
+        closeMobileMenu();
+      }
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    // Filtro do catálogo em tempo real
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const catalogCards = document.querySelectorAll('.catalog-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-ambertech', 'text-steelbg', 'font-bold');
+          b.classList.add('text-mutedtext', 'font-medium');
+        });
+        btn.classList.add('bg-ambertech', 'text-steelbg', 'font-bold');
+        btn.classList.remove('text-mutedtext', 'font-medium');
+
+        const filter = btn.getAttribute('data-filter');
+        catalogCards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Controle do Modal de Cotação
+    const quoteModal = document.getElementById('quoteModal');
+    const modalItemSelect = document.getElementById('modalItem');
+
+    function openQuoteModal(itemName) {
+      if (itemName && modalItemSelect) {
+        modalItemSelect.value = itemName;
+      }
+      document.getElementById('modalError').classList.add('hidden');
+      document.getElementById('modalResultBox').classList.add('hidden');
+      document.getElementById('modalCopyFeedback').classList.add('hidden');
+      quoteModal.classList.remove('hidden');
+      quoteModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeQuoteModal() {
+      quoteModal.classList.add('hidden');
+      quoteModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    quoteModal.addEventListener('click', (e) => {
+      if (e.target === quoteModal) closeQuoteModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !quoteModal.classList.contains('hidden')) {
+        closeQuoteModal();
+      }
+    });
+
+    // Geração do protocolo AI-XXXX
+    function buildQuoteProtocol(name, phone, item, details) {
+      const protocol = 'AI-' + Math.floor(1000 + Math.random() * 9000);
+      const summary =
+        `ARMAZEM DA INDUSTRIA MANAUS LTDA (CNPJ: 53.382.170/0001-44)\n` +
+        `Protocolo de Cotação: ${protocol}\n` +
+        `Cliente/Empresa: ${name}\n` +
+        `Contato: ${phone}\n` +
+        `Solução/Item: ${item}\n` +
+        `Especificações: ${details}\n` +
+        `Unidade: Rua Cumucim, 22 - Aleixo, Manaus - AM`;
+      return { protocol, summary };
+    }
+
+    // Submissão do formulário rápido
+    document.getElementById('quickQuoteForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('quickName').value.trim();
+      const phone = document.getElementById('quickPhone').value.trim();
+      const item = document.getElementById('quickItem').value;
+      const details = document.getElementById('quickDetails').value.trim();
+      const errorBox = document.getElementById('quickError');
+
+      if (name.length < 2 || !phone || !details) {
+        errorBox.textContent = 'Por favor, preencha nome/empresa, telefone e especificações para gerar o protocolo.';
+        errorBox.classList.remove('hidden');
+        return;
+      }
+
+      errorBox.classList.add('hidden');
+      document.getElementById('quickCopyFeedback').classList.add('hidden');
+      const { protocol, summary } = buildQuoteProtocol(name, phone, item, details);
+
+      document.getElementById('quickProtocolBadge').textContent = protocol;
+      document.getElementById('quickFormattedSummary').textContent = summary;
+      document.getElementById('quickResultBox').classList.remove('hidden');
+    });
+
+    // Submissão do modal
+    document.getElementById('modalQuoteForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('modalName').value.trim();
+      const phone = document.getElementById('modalPhone').value.trim();
+      const item = modalItemSelect.value;
+      const details = document.getElementById('modalDetails').value.trim();
+      const errorBox = document.getElementById('modalError');
+
+      if (name.length < 2 || !phone || !details) {
+        errorBox.textContent = 'Por favor, preencha todos os campos obrigatórios para gerar o protocolo.';
+        errorBox.classList.remove('hidden');
+        return;
+      }
+
+      errorBox.classList.add('hidden');
+      document.getElementById('modalCopyFeedback').classList.add('hidden');
+      const { protocol, summary } = buildQuoteProtocol(name, phone, item, details);
+
+      document.getElementById('modalProtocolBadge').textContent = protocol;
+      document.getElementById('modalFormattedSummary').textContent = summary;
+      document.getElementById('modalResultBox').classList.remove('hidden');
+    });
+
+    // Copiar resumo com 1 clique
+    function copySummary(preElementId, feedbackElementId) {
+      const text = document.getElementById(preElementId).textContent;
+      const feedback = document.getElementById(feedbackElementId);
+
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        feedback.classList.remove('hidden');
+      } catch (err) {
+        feedback.textContent = 'Selecione o texto acima para copiar.';
+        feedback.classList.remove('hidden');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // Enviar resumo formatado direto no WhatsApp
+    function sendSummaryToWhatsApp(preElementId) {
+      const text = document.getElementById(preElementId).textContent;
+      const encoded = encodeURIComponent(`Olá, Armazém da Indústria Manaus! Segue minha solicitação de cotação:\n\n${text}`);
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`, '_blank', 'noopener,noreferrer');
+    }
+
+    // Animação suave ao rolar a página
+    document.addEventListener('DOMContentLoaded', () => {
+      const reveals = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        reveals.forEach(el => el.classList.add('active'));
+        return;
+      }
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -25px 0px' });
+
+      reveals.forEach(el => observer.observe(el));
+    });
+  </script>
+</body>
+</html>
